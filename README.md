@@ -1,4 +1,4 @@
-## Hi there 👋
+## About me.
 
 <!--
 **rainapryce4-source/rainapryce4-source** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
